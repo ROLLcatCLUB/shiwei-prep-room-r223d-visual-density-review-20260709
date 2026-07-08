@@ -1,0 +1,164 @@
+{
+  "repo": "ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709",
+  "created_at": "2026-07-09T03:25:18",
+  "status": "ready_for_upload",
+  "zip_sha256": "0087541CCCAC8CFB0D6ECD6EC7AF84C7FA7D976B9C6E86A6F3442579D0419ECE",
+  "files": [
+    {
+      "path": "_REFERENCE_INPUTS/R222C/R222C_daily_prep_polished_samples.md",
+      "bytes": 7747,
+      "sha256": "4A0021D06959D95D97C7537AE89FE3D8595EC3434C2BFB21CCB93DF71336BBDE",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R222C/R222C_daily_prep_polished_samples.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R222C/R222C_quick_prep_polished_samples.md",
+      "bytes": 3613,
+      "sha256": "E8D997C71071AC1C7D37DA33B80B9DF0A5DDE090EEAE5FC8030E7AD76C14B8F8",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R222C/R222C_quick_prep_polished_samples.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R222D_P1/R222D_P1_hardened_fixture_component_cards.md",
+      "bytes": 27703,
+      "sha256": "AAEF4B2A689ACC10F3E7EEA68A7A293868E49A05F033B46829AAFC1C6A10E992",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R222D_P1/R222D_P1_hardened_fixture_component_cards.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223A_P1/R223A_P1_component_recommendation_fixture.json",
+      "bytes": 5754,
+      "sha256": "0A2BFE30B2756D1E56EF6D201F8FE44C5FE0B422931F92C3AE90A763B9EA91CE",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223A_P1/R223A_P1_component_recommendation_fixture.json"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223B/R223B_minimal_workbench_wireframe_spec.md",
+      "bytes": 5406,
+      "sha256": "791DA3A9EC22AE79C0FF88E5A7C93CE64ACB4999CD547208A1857F6DAF580251",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223B/R223B_minimal_workbench_wireframe_spec.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223B/R223B_static_wireframe_fixture.md",
+      "bytes": 4095,
+      "sha256": "DEAA88E6AC15956B0629F47E3A41E2E73B59D8F3D36778133B609256A3DBBC3D",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223B/R223B_static_wireframe_fixture.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223C/R223C_information_density_review.md",
+      "bytes": 1121,
+      "sha256": "B22E69EBF8FCDB789C1E169A60C9B256182D96FF8E9343DD3877B74CD510F648",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223C/R223C_information_density_review.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223C/R223C_r97b_carrier_feasibility_note.md",
+      "bytes": 1316,
+      "sha256": "9C62C858C93E6229924A44335C40BC2801266E766FB31F2CA4955731E7CCC073",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223C/R223C_r97b_carrier_feasibility_note.md"
+    },
+    {
+      "path": "_REFERENCE_INPUTS/R223C/R223C_teacher_action_friction_matrix.md",
+      "bytes": 1140,
+      "sha256": "627A9FF17B68512E7EC15A08C6295486345806C52AF73F76D7D00277FC263F9E",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/_REFERENCE_INPUTS/R223C/R223C_teacher_action_friction_matrix.md"
+    },
+    {
+      "path": "PACKAGE_MANIFEST.json",
+      "bytes": 5411,
+      "sha256": "87C9BCE04AA7D39F7279C111B3C5A8E4FC81C96D07FB2B9213BFACDE785691D2",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/PACKAGE_MANIFEST.json"
+    },
+    {
+      "path": "R223D_bottom_input_non_chat_visual_policy.md",
+      "bytes": 870,
+      "sha256": "98100692F0441A32251CFB7519671C2E436447014E512AFEE2150BEA64B74EA9",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_bottom_input_non_chat_visual_policy.md"
+    },
+    {
+      "path": "R223D_carrier_layout_options.md",
+      "bytes": 1383,
+      "sha256": "0507AD024FC497BEF07B50EE0DF5BDEEE477F3A05AE82229FD9EDE08D12F520F",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_carrier_layout_options.md"
+    },
+    {
+      "path": "R223D_component_strip_density_check.md",
+      "bytes": 895,
+      "sha256": "CF84C38D755EC7DF45AC86420C6D865B2C024A21519D11AAD96E272B1091215A",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_component_strip_density_check.md"
+    },
+    {
+      "path": "R223D_default_collapse_expand_policy.json",
+      "bytes": 1144,
+      "sha256": "9F1D79E28557FE5CC26CE7A48462066B1B69D4EEF04607B91E361AE1FE811C48",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_default_collapse_expand_policy.json"
+    },
+    {
+      "path": "R223D_default_collapse_expand_policy.md",
+      "bytes": 925,
+      "sha256": "0677B3E4E0AD10A3B066EE21F4F60ADCBD0276BB9BE29F91E5B864F09F3D219E",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_default_collapse_expand_policy.md"
+    },
+    {
+      "path": "R223D_desktop_width_constraint_notes.md",
+      "bytes": 1085,
+      "sha256": "F042B661A7DD321344E5973B6A0AB80658214A25CBFC419365DE7D925B160741",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_desktop_width_constraint_notes.md"
+    },
+    {
+      "path": "R223D_quick_mode_3_minute_readability_check.md",
+      "bytes": 1061,
+      "sha256": "43DDA98B292A2755DD68E813DF8A83F712E788944E49CA8CD223125D27818652",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_quick_mode_3_minute_readability_check.md"
+    },
+    {
+      "path": "R223D_report.md",
+      "bytes": 1075,
+      "sha256": "F8734765089767EA949B0C6E7917679B24F885018147774B56338CA2E30B8348",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_report.md"
+    },
+    {
+      "path": "R223D_static_visual_mock_description.md",
+      "bytes": 1321,
+      "sha256": "4BC02940E7EDA6BDC1B7E83EA82690D644FCDFE7DFA8EBAD50A35DEF20B1917D",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_static_visual_mock_description.md"
+    },
+    {
+      "path": "R223D_visual_density_review.md",
+      "bytes": 2092,
+      "sha256": "AAD90CE913DC8F918F53CA3783A107FFDED6B89289D8BC0AD4843CE1F55157CA",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/R223D_visual_density_review.md"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2733,
+      "sha256": "4FCB3E0AFB97851F2DB48E106AA7289F966FD597256F217F9985A88C0A298CDC",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/README.md"
+    },
+    {
+      "path": "README_FOR_GPT_REVIEW.md",
+      "bytes": 853,
+      "sha256": "F24FC7141897BA7093620E84AA4D18AF99A1DAC00C06D99272B066BD9DB74284",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/README_FOR_GPT_REVIEW.md"
+    },
+    {
+      "path": "review_packages/1013R_R223D_STATIC_VISUAL_DENSITY_AND_CARRIER_REVIEW_REVIEW.zip",
+      "bytes": 38052,
+      "sha256": "0087541CCCAC8CFB0D6ECD6EC7AF84C7FA7D976B9C6E86A6F3442579D0419ECE",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/review_packages/1013R_R223D_STATIC_VISUAL_DENSITY_AND_CARRIER_REVIEW_REVIEW.zip"
+    },
+    {
+      "path": "validate_1013R_R223D_static_visual_density.py",
+      "bytes": 4672,
+      "sha256": "9E6CA3117B7E7472CD00278A77E297423A412FE31D40E6A688E638039ABC2E39",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/validate_1013R_R223D_static_visual_density.py"
+    },
+    {
+      "path": "validate_1013R_R223D_static_visual_density_result.json",
+      "bytes": 84,
+      "sha256": "C9A42FC732405C682642B7673A2903A7C3BF4BFE6AF10C5FE4A01933C7D34936",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/validate_1013R_R223D_static_visual_density_result.json"
+    },
+    {
+      "path": "ZIP_SHA256.txt",
+      "bytes": 66,
+      "sha256": "D1DFF1DD200C02C822E66DC0EAF13363D620787108A5172198367EC004EC263B",
+      "raw_url": "https://raw.githubusercontent.com/ROLLcatCLUB/shiwei-prep-room-r223d-visual-density-review-20260709/main/ZIP_SHA256.txt"
+    }
+  ]
+}
